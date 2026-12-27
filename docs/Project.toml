@@ -35,9 +35,10 @@ StochasticDiffEqLowOrder = "d15fe365-ce7f-450a-828a-7985bd5b681b"
 SymbolicIndexingInterface = "2efcf032-c050-4f8e-a9bb-153293bab1f5"
 Symbolics = "0c5d862f-8b57-4792-8d23-62f2024744c7"
 
-[sources]
-CasADiCodegen = {path = ".."}
+[sources.CasADiCodegen]
+path = ".."
 
 [compat]
 BifurcationKit = "0.8.9"
 Documenter = "1"
+OrdinaryDiffEqNonlinearSolve = "2"
